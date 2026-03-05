@@ -7,6 +7,6 @@ Uma calculadora básica desenvolvida para realizar operações matemáticas entr
 - Interface simples e intuitiva.
 
 ## 🛠️ Tecnologias
-- 
+- PhP, HTML, CSS
 
 
